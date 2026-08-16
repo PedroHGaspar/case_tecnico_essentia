@@ -1,0 +1,19 @@
+{
+    "name": "verano/module-store-pickup",
+    "description": "Metodo de entrega Retirado na Loja para Magento 2.",
+    "type": "magento2-module",
+    "require": {
+        "php": "^8.2 || ^8.3",
+        "magento/framework": "*",
+        "magento/module-shipping": "*",
+        "magento/module-sales": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Verano\\StorePickup\\": ""
+        }
+    }
+}
